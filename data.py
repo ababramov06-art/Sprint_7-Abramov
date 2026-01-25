@@ -1,10 +1,10 @@
 class Data:
-    valid_login = 'Max1994'
+    valid_login = 'Abram06'
     valid_password = 'qwerty'
-    valid_firstname = 'Max'
-    valid_courier_data = {'login': 'Max1994', 'password': 'qwerty', 'firstName': 'Max'}
-    courier_data_without_name = {'login': 'Max1994', 'password': '1234'}
-    courier_data_with_wrong_password = {'login': 'Max1994', 'password': '123456'}
+    valid_firstname = 'Abram'
+    valid_courier_data = {'login': 'Abram06', 'password': 'qwerty', 'firstName': 'Max'}
+    courier_data_without_name = {'login': 'Abram06', 'password': '1234'}
+    courier_data_with_wrong_password = {'login': 'Abram06', 'password': '123456'}
 
 
 class OrderData:
@@ -17,9 +17,7 @@ class OrderData:
         'rentTime': 3,
         'deliveryDate': '2024-06-26',
         'comment': 'Погода славная, а это главное.',
-        'color': [
-            'GREY'
-        ]
+        'color': ['GREY']
     }
 
     order_data_black_2 = {
@@ -31,9 +29,7 @@ class OrderData:
         'rentTime': 7,
         'deliveryDate': '2024-06-28',
         'comment': 'Жил я славно в первой трети.',
-        'color': [
-            'BLACK'
-        ]
+        'color': ['BLACK']
     }
 
     order_data_two_colors_3 = {
@@ -45,9 +41,7 @@ class OrderData:
         'rentTime': 1,
         'deliveryDate': '2024-06-30',
         'comment': 'Я вам мозги не пудрю!',
-        'color': [
-            'BLACK', 'GREY'
-        ]
+        'color': ['BLACK', 'GREY']
     }
 
     order_data_no_colors_4 = {
